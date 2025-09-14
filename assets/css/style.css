@@ -1,0 +1,229 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  margin-top: 4px !important;
+  height: 100%;
+  /* background-color: #000 !important; */
+  
+  
+}
+
+/* body { */
+  /* background: url("https://wallpapercave.com/wp/wp2757874.gif") no-repeat center center fixed; */
+  /* background-size: cover; */
+  
+  /* https://images3.alphacoders.com/132/thumbbig-1328396.webp  
+  https://wallpapercave.com/wp/wp2760740.jpg*/
+/* } */
+
+body {
+  background: url("https://wallpapercave.com/wp/wp4650480.jpg") no-repeat center center fixed;
+  background-size: cover;
+}
+
+
+h1 {
+  background-color: black;
+  color: #fff;
+  height: 64px;
+  text-align: center;
+  padding: 5px;
+
+}
+
+/* Movie Card */
+.movieCard {
+  height: 600px; /* uniform poster height */
+  overflow: hidden;
+  border-radius: 10px;
+  position: relative;
+ 
+}
+
+
+
+.movieCard img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* keeps aspect ratio, crops extra neatly */
+  border-radius: 10px;
+}
+
+.movieCard img {
+    width: 100%;
+    height: 95%;     /* instead of 100% */
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.card{
+	background-color:black;
+}
+
+ header img{
+    width: 300px;
+    text-align: center;
+}
+
+/* Title Info */
+.titleInfo {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  background-color: #22254b;
+  width: 100%;
+  color: white;
+  padding: 10px;
+  border-radius: 0 0 10px 10px;
+}
+
+/* .titleInfo h2 { */
+  /* height: 40px; */
+  /* margin: 0; */
+  /* overflow: hidden; */
+  /* white-space: nowrap; */
+  /* text-overflow: ellipsis; */
+  
+/* } */
+
+
+.titleInfo h2 {
+  font-size: 1rem;
+  margin: 0;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.titleInfo h3 {
+  margin: 0;
+}
+
+
+/* Overview on hover */
+.overview {
+  position: absolute;
+  top: 60%;
+  height: 40%;
+  background-color: black;
+  color:white;
+  width: 100%;
+  padding: 15px;
+  transform: translateY(100%);
+  opacity: 0.8;
+  transition: all 0.4s ease-in-out;
+  
+}
+
+.movieCard:hover .overview {
+  transform: translateY(0%);
+  opacity: 0.8;
+  border-radius: 0 0 10px 10px;
+  
+}
+
+
+
+
+
+
+
+
+
+
+
+
+/* *{ */
+	/* padding: 0; */
+	/* margin : 0; */
+	/* box-sizing: border-box; */
+	
+/* } */
+
+/* body{ */
+	/* margin-top:4px !important; */
+	/* height:100%; */
+	/* background-color:#000!important; */
+/* } */
+
+/* h1{ */
+	/* background-color: red; */
+	/* color:#fff; */
+	/* height: 64px; */
+	/* text-align: center; */
+	/* padding:5px; */
+/* } */
+
+/* .movieCard{ */
+	
+	/* height:650px; */
+	/* overflow:hidden; */
+	/* border-radius:10px; */
+/* } */
+
+/* .movieCard img{ */
+	/* height:100%; */
+	/* width:100%; */
+	/* object-fit:fill; */
+/* } */
+
+/* .movieCard { */
+    /* height: 350px;           /* better uniform height */ 
+    /* overflow: hidden; */
+    /* border-radius: 10px; */
+    /* position: relative;      /* needed for absolute children */ 
+}
+
+/* .movieCard img { */
+    /* width: 100%; */
+    /* height: 100%; */
+    /* object-fit: cover;       /* keeps aspect ratio, crops extra */ 
+    /* border-radius: 10px; */
+}
+
+/* .movieCard img { */
+    /* width: 100%; */
+    /* height: 100%; */
+    /* object-fit: contain;   /* fit whole poster */ 
+    /* background: #000;      /* fill empty space with black */ 
+/* } */
+
+
+/* .titleInfo{ */
+	/* position:absolute; */
+	/* left :0; */
+	/* bottom:0; */
+	/* background-color:#22254b; */
+	/* width:100%; */
+	/* color:white; */
+	/* padding:15px; */
+	/* border-radius:10px; */
+/* } */
+/* .overview{ */
+	/* position:absolute; */
+	/* top :60%; */
+	/* height:40%; */
+	/* background-color:white; */
+	/* width:100%; */
+	/* padding:15px; */
+	/* transform: translateY(100%); */
+	/* opacity:0; */
+	/* transition: all 0.4s ease-in-out; */
+/* } */
+
+/* .movieCard :hover .overview{ */
+	/* transform: translateY(0%); */
+	/* opacity:0.8; */
+	/* border-radius:10px; */
+/* } */
+/* .titleInfo h2{ */
+	/* height: 40px; */
+	/* margin:0; */
+	/* overflow:hidden; */
+	/* white-space:nowrap; */
+	/* text-overflow: ellipsis; */
+/* } */
